@@ -1,4 +1,4 @@
-# Oi, eu sou o Miguel 👋
+# Oi, eu sou o Miguel 
  
 **Estagiário de TI e desenvolvedor.** Faço sistemas web, apps de celular e projetos de IoT para resolver problemas do dia a dia, principalmente no varejo e no agro.
  
@@ -11,7 +11,7 @@
 | **AutCar** | Mapa com a posição dos carrinhos de cada loja, com cerca virtual e alertas | React, Leaflet, ESP32 |
 | **Consulta de preço** | Terminal que mostra nome, preço e oferta quando o cliente passa o produto no leitor | Node.js, SQL |
  
-## 🛠️ O que eu uso
+## O que eu uso
  
 **Linguagens**
  
