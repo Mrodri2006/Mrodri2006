@@ -1,3 +1,4 @@
+![Miguel Machado: sistemas web, apps e IoT](banner.png)
 # Oi, eu sou o Miguel 
  
 **Estagiário de TI e desenvolvedor.** Faço sistemas web, apps de celular e projetos de IoT para resolver problemas do dia a dia, principalmente no varejo e no agro.
