@@ -1,6 +1,4 @@
 ![Miguel Machado: sistemas web, apps e IoT](preview.webp)
-
-# Oi, eu sou o Miguel 
  
 **Estagiário de TI e desenvolvedor.** Faço sistemas web, apps de celular e projetos de IoT para resolver problemas do dia a dia, principalmente no varejo e no agro.
  
@@ -12,6 +10,8 @@
 | **AgroNav** | Localização de implementos agrícolas e previsão do tempo para a agricultura familiar, feito em equipe | React Native, Supabase, GNSS |
 | **AutCar** | Mapa com a posição dos carrinhos de cada loja, com cerca virtual e alertas | React, Leaflet, ESP32 |
 | **Consulta de preço** | Terminal que mostra nome, preço e oferta quando o cliente passa o produto no leitor | Node.js, SQL |
+
+## AgroNav, AutCar e Consulta de preço foram feitos junto com o [Ricardo](https://github.com/ricardumr).
  
 ## O que eu uso
  
