@@ -1,3 +1,5 @@
+![Miguel Machado: sistemas web, apps e IoT](banner.png)
+
 # Oi, eu sou o Miguel 
  
 **Estagiário de TI e desenvolvedor.** Faço sistemas web, apps de celular e projetos de IoT para resolver problemas do dia a dia, principalmente no varejo e no agro.
@@ -17,6 +19,7 @@
  
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
  
 **Web e celular**
