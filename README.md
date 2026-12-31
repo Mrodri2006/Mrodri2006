@@ -1,4 +1,4 @@
-![Miguel Machado: sistemas web, apps e IoT](banner.png)
+![Miguel Machado: sistemas web, apps e IoT](preview.webp)
 
 # Oi, eu sou o Miguel 
  
